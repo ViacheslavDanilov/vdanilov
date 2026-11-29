@@ -56,12 +56,6 @@ Every change gets a branch and a pull request. CI and an independent review must
 
 ![Swimlane from agreed criteria through branch, local checks, pull request, CI and review to a squash merge](docs/diagrams/change-to-merge.png)
 
-### What the automated checks guard
-
-`npm run check`, `npm run build` and `npm run test:e2e` run on a developer machine and again in CI, with CodeQL beside them.
-
-![Checks in order: pre-commit hook, npm run check, build and end-to-end tests locally, then three independent GitHub jobs](docs/diagrams/automated-checks.png)
-
 ## 📄 License
 
 MIT © Viacheslav Danilov
