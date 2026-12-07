@@ -16,7 +16,6 @@ const CertificateCard = ({ certificate }) => {
           <div className="flex w-full items-center gap-4 md:gap-5">
             <CompanyLogo
               logo={certificate.logo}
-              logoLight={certificate.logoLight}
               company={certificate.organization}
               url={certificate.organizationUrl || certificate.url}
               brightness={certificate.logoBrightness || 1}
