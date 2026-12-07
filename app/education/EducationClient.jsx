@@ -168,6 +168,7 @@ const CERTIFICATES_DATA = [
     organization: "Vanderbilt University",
     date: "Dec 2026",
     logo: "/education/certificates/vanderbilt.svg",
+    logoLight: "/education/certificates/vanderbilt-on-light.svg",
     url: "https://www.vdanilov.com/education/",
     organizationUrl: "https://www.vanderbilt.edu/",
     logoBrightness: 1.0,
