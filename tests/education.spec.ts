@@ -1,6 +1,7 @@
 import { test, expect, type Page } from "@playwright/test";
 
 const CERTIFICATE_TITLES = [
+  "AI Agent Developer",
   "Back-End Developer",
   "Database Engineer",
   "Figma UI / UX Design",

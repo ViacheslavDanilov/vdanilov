@@ -163,6 +163,17 @@ const ADDITIONAL_EDUCATION_DATA = [
 ];
 const CERTIFICATES_DATA = [
   {
+    id: "vanderbilt-ai-agent-developer",
+    title: "AI Agent Developer",
+    organization: "Vanderbilt University",
+    date: "Dec 2026",
+    logo: "/education/certificates/vanderbilt.svg",
+    logoLight: "/education/certificates/vanderbilt-on-light.svg",
+    url: "https://www.vdanilov.com/education/",
+    organizationUrl: "https://www.vanderbilt.edu/",
+    logoBrightness: 1.0,
+  },
+  {
     id: "meta-back-end-developer",
     title: "Back-End Developer",
     organization: "Meta",
