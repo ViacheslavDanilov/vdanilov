@@ -210,8 +210,9 @@ export default function ProjectPage() {
                 <AutoplayVideo
                   aspectRatio="16 / 9"
                   poster="/portfolio/layerwise/demo-layerwise-poster.webp"
+                  soundHint
                   controls
-                  aria-label="LayerWise web demo: generating a sequence and comparing its streams"
+                  aria-label="LayerWise web demo with a voice-over: generating a sequence, comparing its streams and the same sequence at three bokeh strengths"
                   className="block w-full h-auto"
                 >
                   <source
@@ -223,9 +224,9 @@ export default function ProjectPage() {
               </div>
               <figcaption className="text-center text-sm text-muted mt-3">
                 <span className="text-body">Figure 1.</span> Walkthrough of the
-                web demo: generating a sequence, comparing its streams side by
-                side, zooming in frame by frame, and the same sequence at three
-                bokeh strengths.
+                web demo with a voice-over: generating a sequence, comparing its
+                streams side by side, zooming in to a strand of hair, and the
+                same sequence at three bokeh strengths.
               </figcaption>
             </figure>
           </Section>
