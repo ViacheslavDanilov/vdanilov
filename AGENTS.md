@@ -230,7 +230,8 @@ read from this repository, and each has a `scripts/check.py` that compares what 
 - A pull request that changes one of those fields is not finished until both profiles agree.
   After it merges, run `python3 scripts/check.py` in each profile repository and carry the
   difference. The check lists the site entries that have no file there yet
-- Order of work: this site, then `research-record`, then the CV, then the profiles
+- Order of work for a career fact: this site, then the CV, then the profiles. For a publication
+  or a total: `research-record`, then the sync here, then the CV, then the profiles
 - The home summary also feeds the About text on LinkedIn, not word for word. The About text
   states the same facts and the exact `stats.peerReviewed` count
 
