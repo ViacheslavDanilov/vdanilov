@@ -215,6 +215,25 @@ is not finished until they agree.
 - A new or changed project asset goes to Drive in the same change as the repository. A GitHub
   social preview for the project's own repository (1280 x 640) goes to `_previews/github/<slug>.jpg`
 
+## Profiles on LinkedIn and hh.ru
+
+Two private repositories keep the owner's LinkedIn and hh.ru profiles: `linkedin-profile` and
+`hh-profile`, in `/Users/viacheslav/projects/personal/`. They hold wording only. The facts are
+read from this repository, and each has a `scripts/check.py` that compares what it mirrors.
+
+- What the check reads: `id`, `title`, `company`, `startDate` and `endDate` of each entry in
+  `app/experience/ExperienceClient.jsx`; `id`, `degree`, `institution` and `period` of each
+  degree, and `id` and `title` of each certificate, in `app/education/EducationClient.jsx`; and
+  `stats` in `lib/publications.generated.json`
+- An entry's `id` is the `site_id` and the file name in the profiles. Renaming an `id` breaks both
+  profiles, so rename it there in the same change
+- A pull request that changes one of those fields is not finished until both profiles agree.
+  After it merges, run `python3 scripts/check.py` in each profile repository and carry the
+  difference. The check lists the site entries that have no file there yet
+- Order of work: this site, then `research-record`, then the CV, then the profiles
+- The home summary also feeds the About text on LinkedIn, not word for word. The About text
+  states the same facts and the exact `stats.peerReviewed` count
+
 ## Commands
 
 ```bash
