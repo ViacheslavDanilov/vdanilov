@@ -43,7 +43,7 @@ const HIGHLIGHTS_ITEMS = [
   {
     icon: faChartLine,
     label: "Result",
-    text: "Achieved a 5.3 mmHg test MAE with 52% of predictions within 4 mmHg of the invasive ground truth, enabling accurate, bedside-compatible ICP tracking without surgical intervention.",
+    text: "Achieved a 5.3 mmHg test MAE on the right hemisphere with 52% of predictions within 4 mmHg of the invasive ground truth, enabling accurate, bedside-compatible ICP tracking without surgical intervention.",
   },
 ];
 
@@ -375,14 +375,9 @@ export default function ProjectPage() {
               </li>
               <li>
                 <strong className="text-strong">Test MAE:</strong>{" "}
-                <span className="font-semibold">5.3 mmHg</span> with the mWDN
-                model on unseen subjects.
-              </li>
-              <li>
-                <strong className="text-strong">Hemisphere Breakdown:</strong>{" "}
                 <span className="font-semibold">5.3 mmHg</span> on the right
                 hemisphere and <span className="font-semibold">6.3 mmHg</span>{" "}
-                on the left.
+                on the left, with the mWDN model on unseen subjects.
               </li>
               <li>
                 <strong className="text-strong">Clinical Accuracy:</strong>{" "}
@@ -390,6 +385,12 @@ export default function ProjectPage() {
                 predictions within 4 mmHg of the invasive ground truth.
               </li>
             </ul>
+
+            <p className="text-body leading-relaxed mb-6 text-justify">
+              The linked conference presentation covers an earlier analysis of
+              44 patients, with a test MAE of 5.8 mmHg. The figures on this page
+              come from the extended analysis of 79 subjects.
+            </p>
 
             <p className="text-body leading-relaxed mb-4 text-justify">
               According to standards set by the American National Standards
@@ -515,10 +516,10 @@ export default function ProjectPage() {
             <p className="text-body leading-relaxed text-justify">
               The model achieved a mean absolute error of 2.6 mmHg on validation
               data, aligning with the ±2 mmHg accuracy target. On a held-out
-              test set, performance remained robust (MAE: 5.3 mmHg), with 52% of
-              predictions falling within 4 mmHg of the invasive ground truth, in
-              the 0–15 mmHg range where clinical intervention is often most
-              critical.
+              test set, performance remained robust (MAE: 5.3 mmHg on the right
+              hemisphere), with 52% of predictions falling within 4 mmHg of the
+              invasive ground truth, in the 0–15 mmHg range where clinical
+              intervention is often most critical.
             </p>
           </Section>
 
