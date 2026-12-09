@@ -77,7 +77,7 @@ const EXPERIENCES_DATA = [
       "Led the ML on the SafeICP project, which read intracranial pressure from blood flow without surgery, then worked on Huawei's depth-aware video bokeh; supervised 2 PhD students and 2 postdocs",
     responsibilities: [
       "Led the ML on the SafeICP project with the Institute of Photonic Sciences and Vall d'Hebron surgeons: intracranial pressure from blood flow, no surgery, at 5.3 mmHg MAE on the right hemisphere against the invasive probe",
-      "Built the pipeline behind Huawei's depth-aware video bokeh, from training data to the depth baseline, a model that had to run on the phone inside a 100 GFLOP budget",
+      "Built the pipeline for Huawei's depth-aware video bokeh, from training data to the depth baseline, a model that had to run on the phone inside a 100 GFLOP budget",
       "Supervised 2 PhD students and 2 postdocs on time-series and medical ML",
     ],
     links: [
