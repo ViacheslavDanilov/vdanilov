@@ -43,7 +43,7 @@ const HIGHLIGHTS_ITEMS = [
   {
     icon: faChartLine,
     label: "Result",
-    text: "Achieved a 5.3 mmHg test MAE on the right hemisphere with 52% of predictions within 4 mmHg of the invasive ground truth, enabling accurate, bedside-compatible ICP tracking without surgical intervention.",
+    text: "Achieved a 5.3 mmHg test MAE with 52% of predictions within 4 mmHg of the invasive ground truth, enabling accurate, bedside-compatible ICP tracking without surgical intervention.",
   },
 ];
 
@@ -516,10 +516,10 @@ export default function ProjectPage() {
             <p className="text-body leading-relaxed text-justify">
               The model achieved a mean absolute error of 2.6 mmHg on validation
               data, aligning with the ±2 mmHg accuracy target. On a held-out
-              test set, performance remained robust (MAE: 5.3 mmHg on the right
-              hemisphere), with 52% of predictions falling within 4 mmHg of the
-              invasive ground truth, in the 0–15 mmHg range where clinical
-              intervention is often most critical.
+              test set, performance remained robust (MAE: 5.3 mmHg), with 52% of
+              predictions falling within 4 mmHg of the invasive ground truth, in
+              the 0–15 mmHg range where clinical intervention is often most
+              critical.
             </p>
           </Section>
 
