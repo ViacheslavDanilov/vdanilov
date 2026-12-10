@@ -15,7 +15,7 @@ import NextProject from "@/components/project/NextProject";
 export const metadata = pageMetadata({
   title: "PulmoScore",
   description:
-    "Two-stage ML workflow for COVID-19 severity scoring on chest X-rays, achieving MAE of 0.30 and 11× faster processing.",
+    "Two-stage ML workflow for COVID-19 severity scoring on chest X-rays, achieving MAE of 0.30 out of 6.0 (a 5% average error) and 11× faster processing.",
   path: "/portfolio/pulmoscore/",
   image: {
     url: "/portfolio/previews/pulmoscore.jpg",
@@ -42,7 +42,7 @@ const HIGHLIGHTS_ITEMS = [
   {
     icon: faChartLine,
     label: "Result",
-    text: "Achieved 0.30 MAE out of 6.0 and 11× faster processing, enabling scalable, real-time diagnostics.",
+    text: "Achieved 0.30 MAE out of 6.0 (a 5% average error) and 11× faster processing, enabling scalable, real-time diagnostics.",
   },
 ];
 
