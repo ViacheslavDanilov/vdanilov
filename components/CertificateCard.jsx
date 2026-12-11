@@ -17,7 +17,6 @@ const CertificateCard = ({ certificate }) => {
             <CompanyLogo
               logo={certificate.logo}
               company={certificate.organization}
-              url={certificate.organizationUrl || certificate.url}
               brightness={certificate.logoBrightness || 1}
             />
 
@@ -49,14 +48,9 @@ const CertificateCard = ({ certificate }) => {
               </a>
 
               <div className="flex flex-wrap items-baseline gap-x-3 text-sm">
-                <a
-                  href={certificate.organizationUrl || certificate.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="relative after:absolute after:-top-1 after:-bottom-5 after:-inset-x-3 focus-visible:after:hidden font-medium text-strong md:hover:text-accent uppercase tracking-wider transition-colors cursor-pointer w-fit"
-                >
+                <span className="font-medium text-strong uppercase tracking-wider">
                   {certificate.organization}
-                </a>
+                </span>
                 {certificate.date && (
                   <span className="text-muted">{certificate.date}</span>
                 )}

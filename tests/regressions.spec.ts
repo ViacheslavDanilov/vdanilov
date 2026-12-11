@@ -1173,7 +1173,6 @@ test.describe("Last small tap targets at 360px", () => {
       "main a:has-text('PhD Thesis'), main a:has-text('PhD Abstract')",
     ],
     ["certificate titles", "/education/", "article a.group\\/title"],
-    ["certificate organisations", "/education/", "article a.tracking-wider"],
   ];
 
   for (const [name, path, selector] of targets) {

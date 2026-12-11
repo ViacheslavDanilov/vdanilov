@@ -200,17 +200,12 @@ export const CompanyLogo = ({
   logo,
   logoLight,
   company,
-  url,
   className = "",
   brightness = 1,
   priority = false,
 }) => (
-  <a
-    href={url}
-    target="_blank"
-    rel="noopener noreferrer"
-    className={`relative w-16 h-16 flex-shrink-0 rounded-2xl overflow-hidden border border-strong/10 bg-surface/50 cursor-pointer transition-all duration-300 motion-safe:md:hover:scale-[1.03] md:hover:border-accent/30 ${className}`}
-    aria-label={`${company} website`}
+  <div
+    className={`relative w-16 h-16 flex-shrink-0 rounded-2xl overflow-hidden border border-strong/10 bg-surface/50 ${className}`}
   >
     <Image
       src={logo}
@@ -233,7 +228,7 @@ export const CompanyLogo = ({
         loading={priority ? "eager" : undefined}
       />
     )}
-  </a>
+  </div>
 );
 
 // Job info: centred on phones, left-aligned from md; the title's cap line meets the logo's top edge
@@ -413,7 +408,6 @@ const ExperienceCard = ({ experience, compact = false }) => {
             logo={experience.logo}
             logoLight={experience.logoLight}
             company={experience.company}
-            url={COMPANY_URLS[experience.company]}
             brightness={experience.logoBrightness}
             priority={experience.logoPriority}
             className="max-md:z-10 self-center md:self-auto"
