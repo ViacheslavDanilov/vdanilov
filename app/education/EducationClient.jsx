@@ -169,7 +169,6 @@ const CERTIFICATES_DATA = [
     date: "Dec 2026",
     logo: "/education/certificates/vanderbilt.svg",
     url: "https://www.vdanilov.com/education/",
-    organizationUrl: "https://www.vanderbilt.edu/",
     logoBrightness: 1.0,
   },
   {
@@ -179,8 +178,6 @@ const CERTIFICATES_DATA = [
     date: "Nov 2026",
     logo: "/education/certificates/meta.svg",
     url: "https://coursera.org/verify/professional-cert/8SLMIIIIR8T5",
-    organizationUrl:
-      "https://certifications.facebookblueprint.com/student/catalog",
     logoBrightness: 1.0,
   },
   {
@@ -190,8 +187,6 @@ const CERTIFICATES_DATA = [
     date: "Feb 2026",
     logo: "/education/certificates/meta.svg",
     url: "https://coursera.org/verify/professional-cert/0SEK6U9A20N3",
-    organizationUrl:
-      "https://certifications.facebookblueprint.com/student/catalog",
     logoBrightness: 1.0,
   },
   {
@@ -201,7 +196,6 @@ const CERTIFICATES_DATA = [
     date: "Oct 2025",
     logo: "/education/certificates/skillshare.svg",
     url: "https://coursera.org/verify/specialization/I4H76PVZN9Z2",
-    organizationUrl: "https://www.skillshare.com/",
     logoBrightness: 1.1,
   },
   {
@@ -211,7 +205,6 @@ const CERTIFICATES_DATA = [
     date: "Oct 2025",
     logo: "/education/certificates/scrimba.svg",
     url: "https://coursera.org/verify/specialization/5UGXLV455V59",
-    organizationUrl: "https://scrimba.com/",
     logoBrightness: 1.0,
   },
   {
@@ -221,7 +214,6 @@ const CERTIFICATES_DATA = [
     date: "Sep 2025",
     logo: "/education/certificates/jhu.svg",
     url: "https://coursera.org/verify/specialization/4TE0FF6R5JCB",
-    organizationUrl: "https://www.jhu.edu/",
     logoBrightness: 1.1,
   },
   {
@@ -231,7 +223,6 @@ const CERTIFICATES_DATA = [
     date: "Sep 2021",
     logo: "/education/certificates/aws.svg",
     url: "https://www.udemy.com/certificate/UC-eb6e5170-fed4-42d1-b014-6186c4d5e23e/",
-    organizationUrl: "https://aws.amazon.com/certification/",
     logoBrightness: 1.1,
   },
   {
@@ -241,7 +232,6 @@ const CERTIFICATES_DATA = [
     date: "Sep 2019",
     logo: "/education/certificates/tpu.svg",
     url: "/documents/certificate-training-tpu.pdf",
-    organizationUrl: "https://tpu.ru/en/",
     logoBrightness: 1.1,
   },
   {
@@ -251,7 +241,6 @@ const CERTIFICATES_DATA = [
     date: "Jul 2019",
     logo: "/education/certificates/mda.svg",
     url: "/documents/certificate-mda-language.pdf",
-    organizationUrl: "https://takeielts.britishcouncil.org/mda-college/",
     logoBrightness: 1.1,
   },
   {
@@ -261,7 +250,6 @@ const CERTIFICATES_DATA = [
     date: "Sep 2018",
     logo: "/education/certificates/google-tile.svg",
     url: "/documents/certificate-google-digital-marketing.pdf",
-    organizationUrl: "https://developers.google.com/",
     logoBrightness: 1.1,
   },
   {
@@ -271,7 +259,6 @@ const CERTIFICATES_DATA = [
     date: "Aug 2018",
     logo: "/education/certificates/google-tile.svg",
     url: "/documents/certificate-google-machine-learning.pdf",
-    organizationUrl: "https://developers.google.com/",
     logoBrightness: 1.1,
   },
 ];

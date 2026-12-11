@@ -911,7 +911,7 @@ test.describe("Touch targets at 360px", () => {
       await page.goto(path);
       await cardsSettled(page);
       const misses = await page
-        .locator('main a[aria-label$="website"]:not(:has(img))')
+        .locator('main a[aria-label$="website"]')
         .evaluateAll((links) =>
           links.flatMap((link) => {
             link.scrollIntoView({ block: "center" });
@@ -1173,7 +1173,6 @@ test.describe("Last small tap targets at 360px", () => {
       "main a:has-text('PhD Thesis'), main a:has-text('PhD Abstract')",
     ],
     ["certificate titles", "/education/", "article a.group\\/title"],
-    ["certificate organisations", "/education/", "article a.tracking-wider"],
   ];
 
   for (const [name, path, selector] of targets) {
@@ -1213,16 +1212,8 @@ test.describe("Last small tap targets at 360px", () => {
 
   // Narrow tap areas, kept out of the 44px list, still hide their area on focus
   const narrowTargets = [
-    [
-      "institution links",
-      "/education/",
-      'main a[aria-label$="website"]:not(:has(img))',
-    ],
-    [
-      "company links",
-      "/experience/",
-      'main a[aria-label$="website"]:not(:has(img))',
-    ],
+    ["institution links", "/education/", 'main a[aria-label$="website"]'],
+    ["company links", "/experience/", 'main a[aria-label$="website"]'],
   ];
 
   test("tap areas stay out of the keyboard focus ring", async ({ page }) => {

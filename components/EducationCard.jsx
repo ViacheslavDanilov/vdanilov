@@ -102,7 +102,6 @@ const EducationCard = ({ education }) => {
             logo={education.logo}
             logoLight={education.logoLight}
             company={education.institution}
-            url={education.url}
             brightness={education.logoBrightness}
             priority={education.logoPriority}
             className="self-center md:self-auto"
