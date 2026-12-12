@@ -9,8 +9,7 @@ const D =
   "M910.10 455.99L910.10 331.66C910.10 311.35 910.10 298.92 910.41 287.41C910.82 272.41 911.78 258.28 914.05 243.33C924.32 175.71 957.90 114.32 1008.52 69.87C1059.94 24.72 1125.58 0.00 1193.00 0.00L1193.00 963.40C1193.00 1092.45 1151.15 1218.02 1073.73 1321.26C996.31 1424.50 887.50 1499.85 763.62 1536.01C639.74 1572.17 507.48 1567.17 386.68 1521.78C265.88 1476.39 163.06 1393.04 93.65 1284.26C32.49 1188.42 0.00 1077.09 0.00 963.40C0.00 873.69 20.24 785.14 59.20 704.33C107.73 603.68 183.55 518.66 278.05 459.01C372.55 399.36 481.91 367.45 593.64 366.91C705.40 366.37 815.04 397.24 910.10 455.99ZM910.10 963.40C910.10 1046.57 877.06 1126.34 818.25 1185.15C759.44 1243.96 679.67 1277.00 596.50 1277.00C513.33 1277.00 433.56 1243.96 374.75 1185.15C315.94 1126.34 282.90 1046.57 282.90 963.40C282.90 880.23 315.94 800.46 374.75 741.65C433.56 682.84 513.33 649.80 596.50 649.80C679.67 649.80 759.44 682.84 818.25 741.65C877.06 800.46 910.10 880.23 910.10 963.40Z";
 const V =
   "M0.00 0.00L143.93 0.00C164.59 0.00 177.20 0.00 188.93 0.52C204.04 1.19 218.42 2.75 233.45 6.47C247.19 9.87 260.49 14.83 273.10 21.26C285.71 27.69 297.56 35.55 308.40 44.69C330.47 63.29 345.96 85.16 358.91 108.33C369.31 126.94 378.88 147.84 394.49 181.92L684.54 815.14L990.91 179.72C1001.89 156.95 1008.55 143.14 1014.88 130.81C1023.51 114.00 1032.32 98.38 1042.62 83.92C1052.87 69.53 1064.73 56.02 1079.42 43.97C1086.71 37.99 1094.47 32.52 1102.55 27.70C1110.63 22.88 1119.08 18.65 1127.80 15.08C1136.52 11.51 1145.54 8.59 1154.70 6.36C1164.64 3.94 1174.37 2.44 1184.28 1.51C1193.98 0.60 1203.85 0.25 1214.24 0.11C1221.94 0.00 1230.31 0.00 1244.24 0.00L1391.64 0.00L818.11 1189.50L544.85 1189.50Z";
-// The shade across the ribbon width (offset along the ring radius, opacity) and the shade across the
-// crease (offset along the axis, opacity, 1 at the crease)
+// Shade across the ribbon (offset on the ring radius, opacity) and across the crease (offset on the axis, opacity)
 const UPPER_RING = [
   [0.52573, 1],
   [0.76287, 1],
@@ -104,8 +103,7 @@ const FOLD_STOPS = [
   [0.975, 0.97008],
   [1, 1],
 ];
-// The shade fades out round each cusp, where the ribbon under it narrows to a point: offset along the radius,
-// opacity of the black laid over the mask
+// The shade fades out round each cusp: offset on the radius, opacity of the black laid over the mask
 const CUSP_RADIUS = 90;
 const CUSP_STOPS = [
   [0, 1],
@@ -157,9 +155,7 @@ const CUSP_STOPS = [
   [1, 0],
 ];
 
-// A fold: a polygon whose first edge is the crease, the axis of its gradient (from where the shade starts
-// to the crease), the cusp (the end of the crease on the counter), its strength as a share of
-// --logo-fold-strength, and its ring values
+// A fold: polygon with the crease as its first edge, gradient axis, cusp, strength share, ring values
 const MARKS = {
   vd: {
     width: 2048.87,
@@ -205,7 +201,7 @@ const MARKS = {
   v: { width: 1391.64, height: 1189.5, flat: V },
 };
 
-// The blur softens the vector edge to match a downscaled raster. mark: vd, d or v. style: fold, flat or cut. A style the mark does not have falls back to flat.
+// mark: vd, d or v. style: fold, flat or cut, flat when the mark has none
 export default function Logo({ mark = "vd", style = "fold", className }) {
   const uid = useId().replace(/[^a-zA-Z0-9_-]/g, "");
   const m = MARKS[mark];
