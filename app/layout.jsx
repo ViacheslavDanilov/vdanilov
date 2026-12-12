@@ -45,7 +45,10 @@ export const metadata = {
   },
   description: SITE_DESCRIPTION,
   icons: {
-    icon: "/favicon.webp",
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon-48.png", sizes: "48x48", type: "image/png" },
+    ],
   },
 };
 
