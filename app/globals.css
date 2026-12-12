@@ -92,8 +92,8 @@
   --legend-lipid: #00e379;
   --legend-vasa: #f30f1e;
   --logo-fill: #fff;
-  --logo-fold: #44536b;
-  --logo-fold-strength: 0.55;
+  --logo-fold: #000;
+  --logo-fold-strength: 0.44;
 }
 
 :root {

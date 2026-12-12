@@ -128,7 +128,7 @@ function Navbar() {
         {/* Logo */}
         <Link
           href="/"
-          className="relative after:absolute after:-inset-x-1 after:-inset-y-1.5 focus-visible:after:hidden inline-flex items-center gap-2 cursor-pointer flex-shrink-0"
+          className="relative after:absolute after:-inset-x-1 after:-inset-y-1.5 focus-visible:after:hidden inline-flex items-center gap-2 hover:brightness-125 transition-[filter] duration-200 cursor-pointer flex-shrink-0"
           aria-label="Go to home page"
         >
           <Logo className="h-8 w-auto" />
