@@ -16,8 +16,8 @@ import {
   faBook,
   faUsers,
 } from "@fortawesome/free-solid-svg-icons";
-import Image from "next/image";
 import Link from "next/link";
+import Logo from "@/components/ui/logo";
 
 const socialLinks = [
   {
@@ -73,27 +73,10 @@ function Footer() {
         <div className="space-y-4 text-center lg:text-left lg:col-start-1 lg:row-start-1">
           <Link
             href="/"
-            className="relative after:absolute after:-inset-x-1 after:-inset-y-1.5 focus-visible:after:hidden inline-flex items-center justify-center gap-2 [@media(hover:hover)]:hover:brightness-125 motion-safe:[@media(hover:hover)]:hover:scale-[1.03] transition-all duration-200 origin-center"
+            className="relative after:absolute after:-inset-x-1 after:-inset-y-1.5 focus-visible:after:hidden inline-flex items-center justify-center gap-2 [@media(hover:hover)]:hover:brightness-125 transition-[filter] duration-200"
             aria-label="Go to home page"
           >
-            <Image
-              src="/logo.webp"
-              alt="Viacheslav Danilov"
-              width={42}
-              height={32}
-              quality={100}
-              loading="eager"
-              className="h-8 w-auto light:hidden"
-            />
-            <Image
-              src="/logo-light.webp"
-              alt="Viacheslav Danilov"
-              width={42}
-              height={32}
-              quality={100}
-              loading="eager"
-              className="h-8 w-auto hidden light:block"
-            />
+            <Logo className="h-8 w-auto" />
           </Link>
           <p className="text-sm text-muted mx-auto max-w-sm lg:mx-0 lg:max-w-xs lg:leading-relaxed">
             Bridging scientific research and industrial innovation through

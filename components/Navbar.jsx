@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import Image from "next/image";
+import Logo from "@/components/ui/logo";
 import { usePathname } from "next/navigation";
 import { MenuToggleIcon } from "@/components/ui/menu-toggle-icon";
 import ThemeToggle from "@/components/ui/theme-toggle";
@@ -128,27 +128,10 @@ function Navbar() {
         {/* Logo */}
         <Link
           href="/"
-          className="relative after:absolute after:-inset-x-1 after:-inset-y-1.5 focus-visible:after:hidden inline-flex items-center gap-2 hover:brightness-125 motion-safe:hover:scale-[1.03] transition-all duration-200 origin-center cursor-pointer flex-shrink-0"
+          className="relative after:absolute after:-inset-x-1 after:-inset-y-1.5 focus-visible:after:hidden inline-flex items-center gap-2 hover:brightness-125 transition-[filter] duration-200 cursor-pointer flex-shrink-0"
           aria-label="Go to home page"
         >
-          <Image
-            src="/logo.webp"
-            alt="Viacheslav Danilov"
-            width={42}
-            height={32}
-            quality={100}
-            loading="eager"
-            className="h-8 w-auto light:hidden"
-          />
-          <Image
-            src="/logo-light.webp"
-            alt="Viacheslav Danilov"
-            width={42}
-            height={32}
-            quality={100}
-            loading="eager"
-            className="h-8 w-auto hidden light:block"
-          />
+          <Logo className="h-8 w-auto" />
         </Link>
 
         {/* Desktop Navigation Links */}
