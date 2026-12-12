@@ -3,7 +3,6 @@ import Image from "next/image";
 import AutoplayVideo from "@/components/AutoplayVideo";
 import { PEER_REVIEWED } from "@/lib/publications";
 import DepthFlipText from "@/components/ui/depth-flip-text";
-import CvMenu from "@/components/CvMenu";
 import { LiquidButtonLink } from "@/components/ui/liquid-button";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
@@ -13,9 +12,11 @@ import {
   faOrcid,
   faResearchgate,
 } from "@fortawesome/free-brands-svg-icons";
-import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faFileArrowDown } from "@fortawesome/free-solid-svg-icons";
 
 const EMAIL = "viacheslav.v.danilov@gmail.com";
+const CV_URL =
+  "https://drive.google.com/file/d/1viI3o1RBDoreQcbCwe5zc2NTWpxU7ouk/view";
 
 const socialLinks = [
   {
@@ -134,8 +135,20 @@ const Hero = () => {
             {PEER_REVIEWED} peer-reviewed papers.
           </p>
 
-          <div className="relative order-3 lg:order-none flex flex-wrap items-center justify-center gap-2 sm:gap-3">
-            <CvMenu />
+          <div className="order-3 lg:order-none flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+            <LiquidButtonLink
+              href={CV_URL}
+              target="_blank"
+              className="px-3 sm:px-8 bg-accent/15 border-accent/40"
+              hoverClassName="bg-accent/10"
+              textClassName="flex items-center gap-2 text-sm"
+            >
+              <span className="hidden sm:inline-flex">
+                <FontAwesomeIcon icon={faFileArrowDown} className="w-4 h-4" />
+              </span>
+              Download CV
+              <span className="sr-only">(5 pages)</span>
+            </LiquidButtonLink>
             <LiquidButtonLink
               href={`mailto:${EMAIL}`}
               ariaLabel="Contact me"

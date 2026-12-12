@@ -55,11 +55,8 @@ const cardsSettled = (page: Page) =>
       ),
   );
 
-// Download CV is the left part of a split button, so its box is the whole pill
-const heroButton = (page: Page, name: string) => {
-  const link = page.locator("#hero").getByRole("link", { name });
-  return name === "Download CV" ? link.locator("..") : link;
-};
+const heroButton = (page: Page, name: string) =>
+  page.locator("#hero").getByRole("link", { name });
 
 test.describe("Experience dates west of UTC", () => {
   test.use({ timezoneId: "America/Los_Angeles" });
@@ -1638,13 +1635,8 @@ test.describe("Home hero", () => {
     page,
   }) => {
     await page.goto("/");
-    const hero = page.locator("#hero");
     for (const [name, button] of [
-      ["Download CV", hero.getByRole("link", { name: "Download CV" })],
-      [
-        "Choose CV version",
-        hero.getByRole("button", { name: "Choose CV version" }),
-      ],
+      ["Download CV", heroButton(page, "Download CV")],
       ["Contact me", heroButton(page, "Contact me")],
     ] as const) {
       const layer = button.locator('[data-slot="button-hover"]');
@@ -1681,6 +1673,27 @@ test.describe("Home hero", () => {
     expect(await fill("Contact me")).toBe("rgba(0, 0, 0, 0)");
     expect(await fill("Download CV")).toMatch(/\/ 0\.15\)$/);
   });
+
+  for (const width of [360, 1440]) {
+    test(`Download CV is one pill padded like Contact me at ${width}px`, async ({
+      page,
+    }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto("/");
+      const box = (name: string) =>
+        heroButton(page, name).evaluate((el) => {
+          const s = getComputedStyle(el);
+          return [
+            s.paddingLeft,
+            s.paddingRight,
+            el.getBoundingClientRect().height,
+          ];
+        });
+      const padding = width < 640 ? "12px" : "32px";
+      expect(await box("Download CV")).toEqual([padding, padding, 48]);
+      expect(await box("Contact me")).toEqual([padding, padding, 48]);
+    });
+  }
 
   for (const [width, height] of [
     [360, 740],

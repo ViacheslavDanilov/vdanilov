@@ -204,7 +204,7 @@ is not finished until they agree.
   `portfolio/_previews/jpg/<slug>.jpg` copied to `public/portfolio/previews/<slug>.jpg`. A demo
   video's site copy is lightweight and lives only in `public/`; its high-quality master, poster
   and rebuild sources go to Drive `portfolio/<slug>/video/` (see `cover-lens/video/README.md`).
-  The CV PDFs have their own copy in `My Drive/CV`
+  The CV is one PDF, `My Drive/CV/CV.pdf`, and the home hero links it by its Drive file ID
 - People photos: Drive `people/` holds `cutouts/` (one transparent master per person),
   `originals/` (the source photo and the raw generator output), `site/` (`webp-alpha/` for the
   site, `png/` and `webp/` on grey `#dadada` for the CV) and `tools/`. `public/people/<slug>.webp`
@@ -291,8 +291,8 @@ The site and the CV hold the same string. Changing one means changing the other,
 ## Home summary
 
 The paragraph under the name in `components/Hero.jsx` is the summary. The same text, word for
-word, sits in two more places: the `Text Card - Summary` instance on the first page of each CV
-version in Figma, and the bio in the README of the GitHub profile repository
+word, sits in two more places: the `Text Card - Summary` instance on the first page of the CV in
+Figma, and the bio in the README of the GitHub profile repository
 (`ViacheslavDanilov/ViacheslavDanilov`). Changing it in one place means changing it in all three.
 
 - The paper count in the summary is the exact number from `stats.peerReviewed`, not a rounded
