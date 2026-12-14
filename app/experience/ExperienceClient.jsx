@@ -78,7 +78,7 @@ const EXPERIENCES_DATA = [
     responsibilities: [
       "Led the ML on the SafeICP project with the Institute of Photonic Sciences and Vall d'Hebron surgeons: intracranial pressure from blood flow, no surgery, at 5.3 mmHg mean error against the invasive probe",
       "Built the pipeline for Huawei's depth-aware video bokeh, from training data to the depth baseline, a model that had to run on the phone inside a 100 GFLOP budget",
-      "Supervised 2 PhD students and 2 postdocs on time-series and medical ML",
+      "Supervised 2 PhD students and 2 postdocs on time-series, medical ML and computer vision",
     ],
     links: [
       {
@@ -254,7 +254,7 @@ const EXPERIENCES_DATA = [
     responsibilities: [
       "Built the de-identification model Biospective deployed in PACS: faces and ears gone from CT and MRI at 96% and 94% F1, keeping every intracranial voxel behind a 2 mm margin",
       "Added contrast classification and body part recognition on CT and MRI for Bristol Myers Squibb, sorting trial scans before anyone opened them",
-      "Brought medical text recognition into the product, retraining CLOVA OCR and adding the CRAFT detector for text regions",
+      "Brought medical text recognition into the company's cloud platform for medical images, retraining CLOVA OCR and adding the CRAFT detector for text regions",
     ],
     links: [
       {
