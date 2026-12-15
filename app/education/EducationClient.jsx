@@ -58,7 +58,7 @@ const CORE_EDUCATION_DATA = [
   {
     id: "msc-tsu",
     degree: "MSc in Business Management",
-    field: "Corporate Finance and Strategic Management",
+    field: "Finance and Strategic Management",
     institution: "Tomsk State University",
     url: INSTITUTION_URLS["Tomsk State University"],
     honors: "Honors", // GPA: 5.0/5.0
