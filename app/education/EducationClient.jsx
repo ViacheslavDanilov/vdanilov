@@ -18,7 +18,7 @@ const CORE_EDUCATION_DATA = [
   {
     id: "phd-tpu",
     degree: "PhD in Computer Science",
-    field: "Applied Mathematics and Machine Learning",
+    field: "Applied Mathematics",
     institution: "Tomsk Polytechnic University",
     url: INSTITUTION_URLS["Tomsk Polytechnic University"],
     honors: "Honors", // GPA: 5.0/5.0
