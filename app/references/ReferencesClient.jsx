@@ -97,6 +97,26 @@ const REFERENCES_DATA = [
     },
   },
   {
+    id: "pablo-arias",
+    name: "Pablo Arias, PhD",
+    role: "Assistant Professor",
+    organization: "Pompeu Fabra University",
+    location: "Barcelona · Spain 🇪🇸",
+    category: "Research",
+    image: "/people/pablo-arias.webp",
+    featured: false,
+    socials: {
+      website: "https://www.upf.edu/web/pablo-arias",
+      linkedin:
+        "https://www.linkedin.com/in/pablo-arias-mart%C3%ADnez-132316290/",
+      github: "https://github.com/pariasm",
+      researchgate: "https://www.researchgate.net/profile/Pablo-Arias-5",
+      googleScholar:
+        "https://scholar.google.com/citations?user=9XSPStkAAAAJ&hl=en",
+      email: "pablo.arias@upf.edu",
+    },
+  },
+  {
     id: "turgut-durduran",
     name: "Turgut Durduran, PhD",
     role: "Medical Optics Group Head",
@@ -287,6 +307,24 @@ const REFERENCES_DATA = [
       researchgate:
         "https://www.researchgate.net/scientific-contributions/Alex-Proutski-2210898853",
       email: "alexander.proutski@quantori.com",
+    },
+  },
+  {
+    id: "nicola-brandonisio",
+    name: "Nicola Brandonisio, PhD",
+    role: "Senior AI Architect",
+    organization: "Huawei",
+    location: "Nice · France 🇫🇷",
+    category: "Industry",
+    image: "/people/nicola-brandonisio.webp",
+    featured: false,
+    socials: {
+      linkedin: "https://www.linkedin.com/in/nicola-brandonisio-b64788a/",
+      researchgate:
+        "https://www.researchgate.net/scientific-contributions/Nicola-Brandonisio-2243595869",
+      googleScholar:
+        "https://scholar.google.com/citations?user=YIS8FW0AAAAJ&hl=en",
+      email: "nicola.brandonisio@huawei.com",
     },
   },
   // Pharma
