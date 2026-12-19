@@ -113,7 +113,6 @@ const REFERENCES_DATA = [
       researchgate: "https://www.researchgate.net/profile/Pablo-Arias-5",
       googleScholar:
         "https://scholar.google.com/citations?user=9XSPStkAAAAJ&hl=en",
-      orcid: "https://orcid.org/0000-0002-6961-5156",
       email: "pablo.arias@upf.edu",
     },
   },
