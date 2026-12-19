@@ -168,7 +168,7 @@ const CERTIFICATES_DATA = [
     organization: "Vanderbilt University",
     date: "Dec 2026",
     logo: "/education/certificates/vanderbilt.svg",
-    url: "https://www.vdanilov.com/education/",
+    url: "https://coursera.org/verify/specialization/I0RBPHHVXEIE",
     logoBrightness: 1.0,
   },
   {
