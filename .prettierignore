@@ -12,3 +12,4 @@ node_modules/
 .agents/skills/mobile-native/
 .agents/skills/animation-performance/
 .agents/agents/impeccable-*.md
+.gstack/

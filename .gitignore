@@ -63,3 +63,6 @@ npm-debug.log*
 # Agent hand-off files, see Model routing in .agents/skills/shared/site-conventions.md
 /BRIEF.md
 /STATUS.md
+
+# gstack local state: browser logs and caches
+/.gstack/
