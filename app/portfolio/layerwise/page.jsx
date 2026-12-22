@@ -114,6 +114,10 @@ const TEAM_MEMBERS = [
 
 const RESOURCES = [
   {
+    label: "Project Website",
+    url: "https://layerwise-bokeh.com/",
+  },
+  {
     label: "GitHub",
     url: "https://github.com/ViacheslavDanilov/layerwise-bokeh",
   },
