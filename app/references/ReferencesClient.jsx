@@ -11,8 +11,8 @@ const REFERENCES_DATA = [
   {
     id: "alex-frangi",
     name: "Alejandro Frangi, PhD",
-    role: "Director",
-    organization: "Christabel Pankhurst Institute",
+    role: "Professor",
+    organization: "University of Manchester",
     location: "Manchester · United Kingdom 🇬🇧",
     category: "Research",
     image: "/people/alex-frangi.webp",
