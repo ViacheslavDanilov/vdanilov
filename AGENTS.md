@@ -213,7 +213,7 @@ is not finished until they agree.
 - A new or changed portrait follows the flow and the quality bar in Drive `people/README.md`:
   one head size, shoulders to the frame edges, no mesh or added creases, the same person as the
   source. Check it at full size, have a second model review it, then show the owner. After the
-  yes it goes to Drive, the site, the CV and the SafeICP slide
+  yes it goes to Drive and to every place that shows the person: the site, the CV, the SafeICP slide
 - Write to Drive with `cp`, additive only. Never move, rename or delete a file the owner shares
   by link, and check a copy by its hash
 - A new or changed project asset goes to Drive in the same change as the repository. A GitHub
