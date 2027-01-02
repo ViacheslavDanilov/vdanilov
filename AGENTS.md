@@ -383,6 +383,8 @@ To update them after a new release:
   (`organ-segmentation-samples`) and `instrument-dice` (`catheter-network-comparison`, 3400 px wide,
   the others 2400 px). Each has a white margin of 3% of that width inside it, because the thesis
   files have none. Their copies on Drive carry the site's names
+- The animation `dense-v-net-flow` on both pages is built from `figures/src/dense-v-net.svg`. Its
+  sources are on Drive in `portfolio/sonoguide/video/`
 - Check against the new text: the figures and charts on the SonoGuide and Deep Anatomy pages, the
   descriptions of both in `lib/projects.js`, and the SonoGuide duty line on `/experience`
 

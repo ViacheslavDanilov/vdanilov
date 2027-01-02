@@ -312,31 +312,30 @@ export default function ProjectPage() {
               <a href="#figure-2" className="text-accent hover:underline">
                 Figure 2
               </a>
-              , which depicts our approach to dense feature transfer during both
-              encoding and decoding.
+              , which animates the network from the input volume to the mask.
             </p>
 
             {/* Figure 2: Feature Transfer Animation */}
             <figure id="figure-2" className="mb-6 scroll-mt-24">
               <div className="mx-auto w-full max-w-2xl rounded-xl overflow-hidden border border-line">
                 <AutoplayVideo
-                  aspectRatio="552 / 281"
-                  poster="/portfolio/deep-anatomy/v-net-feature-transfer-poster.webp"
+                  aspectRatio="1180 / 912"
+                  poster="/portfolio/deep-anatomy/dense-v-net-flow-poster.webp"
                   controls
-                  aria-label="V-net Feature Transfer"
+                  aria-label="Data flow through Dense V-Net"
                   className="block w-full h-auto"
                 >
                   <source
-                    src="/portfolio/deep-anatomy/v-net-feature-transfer.mp4"
+                    src="/portfolio/deep-anatomy/dense-v-net-flow.mp4"
                     type="video/mp4"
                   />
                   Your browser does not support the video tag.
                 </AutoplayVideo>
               </div>
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 2.</span> Dense feature
-                transfer mechanism: concatenation of earlier outputs during
-                encoding and decoding.
+                <span className="text-body">Figure 2.</span> Data flow through
+                Dense V-Net: sequential, skip, and dense connections, block by
+                block.
               </figcaption>
             </figure>
 

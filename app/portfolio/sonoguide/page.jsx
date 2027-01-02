@@ -292,7 +292,7 @@ export default function ProjectPage() {
               <a href="#figure-3" className="text-accent hover:underline">
                 Figure 3
               </a>
-              , and the dense feature transfer mechanism is illustrated in{" "}
+              , and the flow of data through it is animated in{" "}
               <a href="#figure-4" className="text-accent hover:underline">
                 Figure 4
               </a>
@@ -320,23 +320,23 @@ export default function ProjectPage() {
             <figure id="figure-4" className="scroll-mt-24">
               <div className="mx-auto w-full max-w-2xl rounded-xl overflow-hidden border border-line">
                 <AutoplayVideo
-                  aspectRatio="552 / 281"
-                  poster="/portfolio/sonoguide/v-net-feature-transfer-poster.webp"
+                  aspectRatio="1180 / 912"
+                  poster="/portfolio/sonoguide/dense-v-net-flow-poster.webp"
                   controls
-                  aria-label="V-net Feature Transfer"
+                  aria-label="Data flow through Dense V-Net"
                   className="block w-full h-auto"
                 >
                   <source
-                    src="/portfolio/sonoguide/v-net-feature-transfer.mp4"
+                    src="/portfolio/sonoguide/dense-v-net-flow.mp4"
                     type="video/mp4"
                   />
                   Your browser does not support the video tag.
                 </AutoplayVideo>
               </div>
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 4.</span> Dense feature
-                transfer during encoding and decoding, allowing early-layer
-                features to influence deeper representations.
+                <span className="text-body">Figure 4.</span> Data flow through
+                Dense V-Net: sequential, skip, and dense connections, block by
+                block.
               </figcaption>
             </figure>
           </Section>

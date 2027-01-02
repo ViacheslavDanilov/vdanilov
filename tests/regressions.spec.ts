@@ -1320,12 +1320,12 @@ test.describe("Page weight", () => {
       await page.goto(`/portfolio/${project}/`);
 
       const video = page.locator(
-        `video[controls] source[src="/portfolio/${project}/v-net-feature-transfer.mp4"]`,
+        `video[controls] source[src="/portfolio/${project}/dense-v-net-flow.mp4"]`,
       );
       await expect(video).toHaveCount(1);
 
       const response = await request.get(
-        `/portfolio/${project}/v-net-feature-transfer.mp4`,
+        `/portfolio/${project}/dense-v-net-flow.mp4`,
       );
       expect(response.status()).toBe(200);
       expect(response.headers()["content-type"]).toContain("video/mp4");
