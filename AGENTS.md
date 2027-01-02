@@ -214,8 +214,8 @@ is not finished until they agree.
   one head size, shoulders to the frame edges, no mesh or added creases, the same person as the
   source. Check it at full size, have a second model review it, then show the owner. After the
   yes it goes to Drive and to every place that shows the person: the site, the CV, the SafeICP slide
-- Write to Drive with `cp`, additive only. Never move, rename or delete a file the owner shares
-  by link, and check a copy by its hash
+- Write to Drive with `cp`, additive only, except the two thesis PDFs ("PhD thesis documents" below).
+  Never move, rename or delete a file the owner shares by link, and check a copy by its hash
 - A new or changed project asset goes to Drive in the same change as the repository. A GitHub
   social preview for the project's own repository (1280 x 640) goes to `_previews/github/<slug>.jpg`
 
@@ -365,6 +365,28 @@ edited from here, and the site cannot read it at build time.
   shown here or in the CV that the record lacks is added to the record first
 - The CV selects some of these works by hand in Figma. After a sync that changes a title, a link or
   a total, carry the change into the CV too
+
+## PhD thesis documents
+
+The thesis and its extended summary come from the private repository `phd-thesis`
+(`/Users/viacheslav/projects/personal/phd-thesis`), which is the source of record. The site serves
+the PDFs of its latest release at `public/phd/phd-thesis.pdf` and `public/phd/phd-summary.pdf`.
+People keep these two links, so the paths never change.
+
+To update them after a new release:
+
+- `gh release download -R ViacheslavDanilov/phd-thesis -D <empty folder>` takes the latest release
+- Copy both files over `public/phd/`, and over `phd/` in the Drive folder of the site. Overwriting
+  these two with `cp` is the one exception to the additive rule for Drive
+- The pictures on the two project pages come from `figures/out/` of that repository: `dense-v-net`,
+  `catheter-masks` (`catheter-segmentation-samples` here), `organ-masks`
+  (`organ-segmentation-samples`) and `instrument-dice` (`catheter-network-comparison`, 3400 px wide,
+  the others 2400 px). Each has a white margin of 3% of that width inside it, because the thesis
+  files have none. Their copies on Drive carry the site's names
+- The animation `dense-v-net-flow` on both pages is made by `.assets/demo/render.sh` of that
+  repository, from the same figure. Copy its video and poster over both pages' files
+- Check against the new text: the figures and charts on the SonoGuide and Deep Anatomy pages, the
+  descriptions of both in `lib/projects.js`, and the SonoGuide duty line on `/experience`
 
 ## Portfolio project pages
 

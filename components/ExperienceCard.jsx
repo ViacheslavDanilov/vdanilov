@@ -145,7 +145,7 @@ export const BulletList = ({ items }) => (
 const isSitePage = (url) => url.startsWith("/") && !url.endsWith(".pdf");
 
 // Links list component
-const LinksList = ({ links }) => (
+export const LinksList = ({ links }) => (
   <ul className="space-y-3" role="list">
     {links.map((pub) => (
       <li key={pub.url ?? pub.title} className="flex items-start gap-3">

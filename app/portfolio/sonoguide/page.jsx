@@ -16,7 +16,7 @@ import NextProject from "@/components/project/NextProject";
 export const metadata = pageMetadata({
   title: "SonoGuide",
   description:
-    "Deep learning solution for surgical tool segmentation in 3D ultrasound, achieving 93.6% Dice score for real-time catheter localization.",
+    "Deep learning solution for surgical tool segmentation in 3D ultrasound, achieving 93.2% Dice score for catheter localization.",
   path: "/portfolio/sonoguide/",
   image: {
     url: "/portfolio/previews/sonoguide.jpg",
@@ -33,7 +33,7 @@ const HIGHLIGHTS_ITEMS = [
   {
     icon: faBullseye,
     label: "Task",
-    text: "Develop a deep learning solution (V-net) to segment surgical tools in noisy ultrasound volumes for real-time surgical navigation.",
+    text: "Develop a deep learning solution (V-net) to segment surgical tools in noisy ultrasound volumes for surgical navigation.",
   },
   {
     icon: faCogs,
@@ -43,7 +43,7 @@ const HIGHLIGHTS_ITEMS = [
   {
     icon: faChartLine,
     label: "Result",
-    text: "Achieved 93.6% Dice score, 13 points higher than U-net, and enabled precise, automated catheter detection in clinical ultrasound workflows.",
+    text: "Achieved 93.2% Dice score, 13 points higher than U-net, and enabled precise, automated catheter detection in clinical ultrasound workflows.",
   },
 ];
 
@@ -110,11 +110,11 @@ const TEAM_MEMBERS = [
 const RESOURCES = [
   {
     label: "PhD Thesis",
-    url: "https://earchive.tpu.ru/handle/11683/61940?locale=en",
+    url: "/phd/phd-thesis.pdf",
   },
   {
-    label: "PhD Abstract",
-    url: "https://earchive.tpu.ru/handle/11683/61925?locale=en",
+    label: "PhD Summary",
+    url: "/phd/phd-summary.pdf",
   },
   {
     label: "Journal Article",
@@ -268,8 +268,8 @@ export default function ProjectPage() {
               <li>
                 <strong className="text-strong">Architecture:</strong> The V-net
                 employs a symmetric encoder-decoder structure with dense
-                skip-connections, dilated convolutions, instance normalization,
-                ELU activations, and dropout.
+                skip-connections, instance normalization, ELU activations, and
+                dropout.
               </li>
               <li>
                 <strong className="text-strong">Training Strategy:</strong>{" "}
@@ -278,8 +278,8 @@ export default function ProjectPage() {
               </li>
               <li>
                 <strong className="text-strong">Hyperparameter Tuning:</strong>{" "}
-                T-test-based selection method reducing the search space from
-                millions to a few hundred combinations.
+                T-test-based selection that tried 69 configurations, where a
+                grid search would need about 248 million.
               </li>
               <li>
                 <strong className="text-strong">Inference:</strong> Test-time
@@ -292,7 +292,7 @@ export default function ProjectPage() {
               <a href="#figure-3" className="text-accent hover:underline">
                 Figure 3
               </a>
-              , and the dense feature transfer mechanism is illustrated in{" "}
+              , and the flow of data through it is animated in{" "}
               <a href="#figure-4" className="text-accent hover:underline">
                 Figure 4
               </a>
@@ -302,40 +302,41 @@ export default function ProjectPage() {
             {/* Figure 3: V-net Architecture */}
             <figure id="figure-3" className="mb-8 scroll-mt-24">
               <ImageLightbox
-                src="/portfolio/sonoguide/v-net-architecture.webp"
-                alt="V-net Architecture"
-                width={2036}
-                height={1266}
+                src="/portfolio/sonoguide/dense-v-net.webp"
+                alt="Dense V-Net architecture"
+                width={2400}
+                height={2154}
                 maxWidth="2xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 3.</span> Full V-net
-                architecture highlighting the layered structure and rich network
-                of skip-connections.
+                <span className="text-body">Figure 3.</span> V-net architecture
+                (Dense V-Net in the figures): five encoder blocks, a bottleneck,
+                and five decoder blocks, joined by skip and dense connections.
+                The example input is a catheter volume.
               </figcaption>
             </figure>
 
-            {/* Figure 4: Feature Transfer */}
+            {/* Figure 4: Data Flow Animation */}
             <figure id="figure-4" className="scroll-mt-24">
               <div className="mx-auto w-full max-w-2xl rounded-xl overflow-hidden border border-line">
                 <AutoplayVideo
-                  aspectRatio="552 / 281"
-                  poster="/portfolio/sonoguide/v-net-feature-transfer-poster.webp"
+                  aspectRatio="1180 / 912"
+                  poster="/portfolio/sonoguide/dense-v-net-flow-poster.webp"
                   controls
-                  aria-label="V-net Feature Transfer"
+                  aria-label="Data flow through Dense V-Net"
                   className="block w-full h-auto"
                 >
                   <source
-                    src="/portfolio/sonoguide/v-net-feature-transfer.mp4"
+                    src="/portfolio/sonoguide/dense-v-net-flow.mp4"
                     type="video/mp4"
                   />
                   Your browser does not support the video tag.
                 </AutoplayVideo>
               </div>
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 4.</span> Dense feature
-                transfer during encoding and decoding, allowing early-layer
-                features to influence deeper representations.
+                <span className="text-body">Figure 4.</span> Data flow through
+                Dense V-Net: sequential, skip, and dense connections, block by
+                block.
               </figcaption>
             </figure>
           </Section>
@@ -351,12 +352,12 @@ export default function ProjectPage() {
               <li>
                 <strong className="text-strong">V-net (TTA):</strong>{" "}
                 <span className="font-semibold text-strong">
-                  93.6 ± 2.4% DSC
+                  93.2 ± 2.6% DSC
                 </span>
               </li>
               <li>
-                <strong className="text-strong">Standard U-net:</strong> 80.5 ±
-                5.8% DSC
+                <strong className="text-strong">Standard U-net:</strong> 80.2 ±
+                5.4% DSC
               </li>
               <li>
                 <strong className="text-strong">SegNet / FCN:</strong> &lt;25%
@@ -371,66 +372,46 @@ export default function ProjectPage() {
             </p>
 
             <p className="text-body leading-relaxed mb-6 text-justify">
-              Segmentation accuracy on synthetic and real samples is shown in{" "}
+              Segmentation on real and synthetic volumes is shown in{" "}
               <a href="#figure-5" className="text-accent hover:underline">
                 Figure 5
-              </a>{" "}
-              and{" "}
+              </a>
+              , and the comparison with other networks in{" "}
               <a href="#figure-6" className="text-accent hover:underline">
                 Figure 6
-              </a>
-              , and the comparison with other networks is presented in{" "}
-              <a href="#figure-7" className="text-accent hover:underline">
-                Figure 7
               </a>
               .
             </p>
 
-            {/* Figure 5: Synthetic Sample */}
+            {/* Figure 5: Segmentation Samples */}
             <figure id="figure-5" className="mb-8 scroll-mt-24">
               <ImageLightbox
-                src="/portfolio/sonoguide/segmentation-of-synthetic-sample.webp"
-                alt="Segmentation of Synthetic Sample"
-                width={1650}
-                height={1100}
-                maxWidth="2xl"
+                src="/portfolio/sonoguide/catheter-segmentation-samples.webp"
+                alt="Catheter segmentation on two real and two synthetic volumes"
+                width={2400}
+                height={1824}
+                maxWidth="3xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 5.</span> Segmentation
-                results on a synthetic sample showing network prediction (white)
-                vs ground truth (red).
+                <span className="text-body">Figure 5.</span> Two real and two
+                synthetic volumes: the ground truth on the scan, and its
+                comparison with the Dense V-Net prediction.
               </figcaption>
             </figure>
 
-            {/* Figure 6: Real Sample */}
+            {/* Figure 6: Network Comparison */}
             <figure id="figure-6" className="mb-8 scroll-mt-24">
               <ImageLightbox
-                src="/portfolio/sonoguide/segmentation-of-real-sample.webp"
-                alt="Segmentation of Real Sample"
-                width={1650}
-                height={1100}
-                maxWidth="2xl"
-              />
-              <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 6.</span> Segmentation
-                results on a real ultrasound sample across axial, sagittal, and
-                coronal planes.
-              </figcaption>
-            </figure>
-
-            {/* Figure 7: Network Comparison */}
-            <figure id="figure-7" className="mb-8 scroll-mt-24">
-              <ImageLightbox
-                src="/portfolio/sonoguide/comparison-with-other-networks.webp"
-                alt="Comparison with Other Networks"
+                src="/portfolio/sonoguide/catheter-network-comparison.webp"
+                alt="Test Dice of seven networks and the gain from TTA"
                 width={3400}
-                height={1500}
+                height={1598}
                 maxWidth="2xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 7.</span> Performance
-                comparison of V-net against FCN, SegNet, Deep Medic, and U-net
-                variants.
+                <span className="text-body">Figure 6.</span> Dice on the test
+                set for V-net (Dense V-Net in the chart) against FCN, SegNet,
+                DeepMedic, and U-net variants, and the gain from TTA.
               </figcaption>
             </figure>
 
@@ -490,7 +471,7 @@ export default function ProjectPage() {
             </p>
             <p className="text-body leading-relaxed text-justify">
               Future work may include adapting the model for other
-              low-resolution modalities, extending real-time capabilities, and
+              low-resolution modalities, adding real-time inference, and
               integrating AR-based visualization during surgery. The methods are
               also applicable to oncology, neurosurgery, and vascular
               interventions.

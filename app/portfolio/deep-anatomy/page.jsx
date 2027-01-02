@@ -43,7 +43,7 @@ const HIGHLIGHTS_ITEMS = [
   {
     icon: faChartLine,
     label: "Result",
-    text: "Achieved state-of-the-art Dice scores (up to 0.96), outperforming 11 benchmark models in 3 out of 5 tasks, and enabling precise, automated anatomical analysis to support surgical decision-making.",
+    text: "Achieved Dice scores up to 0.96, comparable to the best entries of the Medical Segmentation Decathlon and above all 11 compared entries on 3 of 5 organs, enabling precise, automated anatomical analysis to support surgical decision-making.",
   },
 ];
 
@@ -110,11 +110,11 @@ const TEAM_MEMBERS = [
 const RESOURCES = [
   {
     label: "PhD Thesis",
-    url: "https://earchive.tpu.ru/handle/11683/61940?locale=en",
+    url: "/phd/phd-thesis.pdf",
   },
   {
-    label: "PhD Abstract",
-    url: "https://portal.tpu.ru/council/ad-new?dst_id=1142",
+    label: "PhD Summary",
+    url: "/phd/phd-summary.pdf",
   },
 ];
 
@@ -161,7 +161,7 @@ export default function ProjectPage() {
                 skip connections to address challenges in training deep models,
                 especially the vanishing gradient problem. Trained and validated
                 on datasets from globally recognized medical institutions, the
-                model surpassed 11 leading segmentation solutions in the{" "}
+                model was compared with 11 entries of the{" "}
                 <a
                   href="http://medicaldecathlon.com/"
                   target="_blank"
@@ -170,9 +170,8 @@ export default function ProjectPage() {
                 >
                   Medical Segmentation Decathlon
                 </a>
-                . The system demonstrated consistently high Dice similarity
-                scores, notably achieving best-in-class performance for three
-                organs and near-top accuracy for the remaining two. These
+                . On three organs, its Dice was higher than that of every entry,
+                and on the other two it was within 4 points of the best. These
                 results underline the model&apos;s robustness, generalization
                 power, and real-world clinical applicability.
               </p>
@@ -181,14 +180,14 @@ export default function ProjectPage() {
 
           <Section title="Data">
             <p className="text-body leading-relaxed mb-4 text-justify">
-              The training data consisted of de-identified, reformatted 3D
-              medical imaging datasets from five prominent research centers:
+              The data consisted of five de-identified, reformatted datasets of
+              labeled 3D medical images:
             </p>
             <ul className="space-y-2 text-body mb-6 text-justify">
               <li className="flex items-start gap-2">
                 <span className="text-accent mt-1">•</span>
                 <span>
-                  <strong className="text-strong">Left Atrium:</strong> 30 MRI
+                  <strong className="text-strong">Left Atrium:</strong> 20 MRI
                   scans from{" "}
                   <a
                     href="https://www.kcl.ac.uk/"
@@ -203,7 +202,7 @@ export default function ProjectPage() {
               <li className="flex items-start gap-2">
                 <span className="text-accent mt-1">•</span>
                 <span>
-                  <strong className="text-strong">Pancreas:</strong> 420 CT
+                  <strong className="text-strong">Pancreas:</strong> 281 CT
                   scans from{" "}
                   <a
                     href="https://www.mskcc.org/"
@@ -218,7 +217,7 @@ export default function ProjectPage() {
               <li className="flex items-start gap-2">
                 <span className="text-accent mt-1">•</span>
                 <span>
-                  <strong className="text-strong">Spleen:</strong> 190 CT scans
+                  <strong className="text-strong">Spleen:</strong> 41 CT scans
                   from{" "}
                   <a
                     href="https://www.mskcc.org/"
@@ -233,7 +232,7 @@ export default function ProjectPage() {
               <li className="flex items-start gap-2">
                 <span className="text-accent mt-1">•</span>
                 <span>
-                  <strong className="text-strong">Hippocampus:</strong> 394 MRI
+                  <strong className="text-strong">Hippocampus:</strong> 260 MRI
                   scans from{" "}
                   <a
                     href="https://www.vumc.org/main/home"
@@ -248,16 +247,8 @@ export default function ProjectPage() {
               <li className="flex items-start gap-2">
                 <span className="text-accent mt-1">•</span>
                 <span>
-                  <strong className="text-strong">Liver:</strong> 201 CT scans
-                  from{" "}
-                  <a
-                    href="https://www.ircad.fr/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-accent hover:underline"
-                  >
-                    IRCAD
-                  </a>
+                  <strong className="text-strong">Liver:</strong> 131 CT scans
+                  from several clinical sites
                 </span>
               </li>
             </ul>
@@ -287,9 +278,9 @@ export default function ProjectPage() {
               gradient stability, and feature reuse. The V-net employs a
               symmetric encoder-decoder structure with dense skip-connections
               not only between matching levels but also within the encoder and
-              decoder themselves. Each block includes dilated convolutions,
-              instance normalization, ELU activations, and dropout, improving
-              feature preservation and convergence in deep layers (
+              decoder themselves. Each block includes convolutions, instance
+              normalization, ELU activations, and dropout, improving feature
+              preservation and convergence in deep layers (
               <a href="#figure-1" className="text-accent hover:underline">
                 Figure 1
               </a>
@@ -299,52 +290,52 @@ export default function ProjectPage() {
             {/* Figure 1: V-net Architecture */}
             <figure id="figure-1" className="mb-6 scroll-mt-24">
               <ImageLightbox
-                src="/portfolio/deep-anatomy/v-net-architecture.webp"
-                alt="V-net Architecture"
-                width={2036}
-                height={1266}
+                src="/portfolio/deep-anatomy/dense-v-net.webp"
+                alt="Dense V-Net architecture"
+                width={2400}
+                height={2154}
                 maxWidth="2xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
                 <span className="text-body">Figure 1.</span> V-net architecture
-                with symmetric encoder-decoder structure and dense
-                skip-connections for multi-organ segmentation.
+                (Dense V-Net in the figures): five encoder blocks, a bottleneck,
+                and five decoder blocks, joined by skip and dense connections.
+                The example input is a catheter volume from SonoGuide.
               </figcaption>
             </figure>
 
             <p className="text-body leading-relaxed mb-4 text-justify">
               To further mitigate vanishing gradients and preserve low-level
-              spatial cues, we introduced intra-block feature concatenation,
-              allowing early-layer features to influence deeper representations.
-              This mechanism is shown in{" "}
+              spatial cues, each block also receives the outputs of the earlier
+              blocks, so early features reach deeper layers. This mechanism is
+              shown in{" "}
               <a href="#figure-2" className="text-accent hover:underline">
                 Figure 2
               </a>
-              , which depicts our approach to dense feature transfer during both
-              encoding and decoding.
+              , which animates the network from the input volume to the mask.
             </p>
 
-            {/* Figure 2: Feature Transfer Animation */}
+            {/* Figure 2: Data Flow Animation */}
             <figure id="figure-2" className="mb-6 scroll-mt-24">
               <div className="mx-auto w-full max-w-2xl rounded-xl overflow-hidden border border-line">
                 <AutoplayVideo
-                  aspectRatio="552 / 281"
-                  poster="/portfolio/deep-anatomy/v-net-feature-transfer-poster.webp"
+                  aspectRatio="1180 / 912"
+                  poster="/portfolio/deep-anatomy/dense-v-net-flow-poster.webp"
                   controls
-                  aria-label="V-net Feature Transfer"
+                  aria-label="Data flow through Dense V-Net"
                   className="block w-full h-auto"
                 >
                   <source
-                    src="/portfolio/deep-anatomy/v-net-feature-transfer.mp4"
+                    src="/portfolio/deep-anatomy/dense-v-net-flow.mp4"
                     type="video/mp4"
                   />
                   Your browser does not support the video tag.
                 </AutoplayVideo>
               </div>
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 2.</span> Dense feature
-                transfer mechanism showing intra-block concatenation during
-                encoding and decoding phases.
+                <span className="text-body">Figure 2.</span> Data flow through
+                Dense V-Net: sequential, skip, and dense connections, block by
+                block.
               </figcaption>
             </figure>
 
@@ -357,9 +348,10 @@ export default function ProjectPage() {
               </li>
               <li>
                 <strong className="text-strong">Hyperparameter Tuning:</strong>{" "}
-                We applied a t-test-based selection method, reducing the search
-                space from millions of combinations to a few hundred,
-                significantly improving efficiency.
+                We applied a t-test-based selection method to the catheter data
+                of SonoGuide. It tried 69 configurations, where a grid search
+                would need about 248 million, and the organs use the same
+                settings.
               </li>
               <li>
                 <strong className="text-strong">Test-Time Augmentation:</strong>{" "}
@@ -376,7 +368,7 @@ export default function ProjectPage() {
               demonstrated consistently high segmentation performance across a
               variety of anatomical structures and imaging modalities, as
               measured by the Dice Similarity Coefficient (DSC). Notably, the
-              model surpassed most existing benchmarks from the{" "}
+              model was comparable to the best entries of the{" "}
               <a
                 href="http://medicaldecathlon.com/"
                 target="_blank"
@@ -435,95 +427,28 @@ export default function ProjectPage() {
               These results are particularly remarkable considering the
               complexity and variability in organ morphology, as well as the
               different imaging modalities (MRI for brain and cardiac
-              structures, CT for abdominal structures). Visual comparisons in{" "}
+              structures, CT for abdominal structures). One case of each organ
+              is shown in{" "}
               <a href="#figure-3" className="text-accent hover:underline">
-                Figures 3–7
-              </a>{" "}
-              show the model&apos;s predicted segmentation masks (in white)
-              alongside ground truth annotations (in red) across axial,
-              sagittal, and coronal views.
+                Figure 3
+              </a>
+              .
             </p>
 
-            {/* Figure 3: Liver Segmentation */}
-            <figure id="figure-3" className="mb-6 scroll-mt-24">
+            {/* Figure 3: Organ Segmentation */}
+            <figure id="figure-3" className="mb-8 scroll-mt-24">
               <ImageLightbox
-                src="/portfolio/deep-anatomy/segmentation-of-liver.webp"
-                alt="Liver Segmentation Results"
-                width={1650}
-                height={1100}
-                maxWidth="2xl"
+                src="/portfolio/deep-anatomy/organ-segmentation-samples.webp"
+                alt="Segmentation of the left atrium, pancreas, spleen, hippocampus, and liver"
+                width={2400}
+                height={1986}
+                maxWidth="3xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 3.</span> Liver segmentation
-                results showing predicted masks (white) vs ground truth (red)
-                across axial, sagittal, and coronal views. DSC: 95.9%.
-              </figcaption>
-            </figure>
-
-            {/* Figure 4: Hippocampus Segmentation */}
-            <figure id="figure-4" className="mb-6 scroll-mt-24">
-              <ImageLightbox
-                src="/portfolio/deep-anatomy/segmentation-of-hippocampus.webp"
-                alt="Hippocampus Segmentation Results"
-                width={1650}
-                height={1100}
-                maxWidth="2xl"
-              />
-              <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 4.</span> Hippocampus
-                segmentation results showing predicted masks (white) vs ground
-                truth (red) across axial, sagittal, and coronal views. DSC:
-                94.9%.
-              </figcaption>
-            </figure>
-
-            {/* Figure 5: Spleen Segmentation */}
-            <figure id="figure-5" className="mb-6 scroll-mt-24">
-              <ImageLightbox
-                src="/portfolio/deep-anatomy/segmentation-of-spleen.webp"
-                alt="Spleen Segmentation Results"
-                width={1650}
-                height={1100}
-                maxWidth="2xl"
-              />
-              <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 5.</span> Spleen segmentation
-                results showing predicted masks (white) vs ground truth (red)
-                across axial, sagittal, and coronal views. DSC: 93.6%.
-              </figcaption>
-            </figure>
-
-            {/* Figure 6: Left Atrium Segmentation */}
-            <figure id="figure-6" className="mb-6 scroll-mt-24">
-              <ImageLightbox
-                src="/portfolio/deep-anatomy/segmentation-of-left-atrium.webp"
-                alt="Left Atrium Segmentation Results"
-                width={1650}
-                height={1100}
-                maxWidth="2xl"
-              />
-              <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 6.</span> Left atrium
-                segmentation results showing predicted masks (white) vs ground
-                truth (red) across axial, sagittal, and coronal views. DSC:
-                92.2%.
-              </figcaption>
-            </figure>
-
-            {/* Figure 7: Pancreas Segmentation */}
-            <figure id="figure-7" className="mb-6 scroll-mt-24">
-              <ImageLightbox
-                src="/portfolio/deep-anatomy/segmentation-of-pancreas.webp"
-                alt="Pancreas Segmentation Results"
-                width={1650}
-                height={1100}
-                maxWidth="2xl"
-              />
-              <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 7.</span> Pancreas
-                segmentation results showing predicted masks (white) vs ground
-                truth (red) across axial, sagittal, and coronal views. DSC:
-                82.9%.
+                <span className="text-body">Figure 3.</span> One case of each
+                organ: the ground truth on the scan, and its comparison with the
+                Dense V-Net prediction. The Dice under each name belongs to that
+                case, without TTA.
               </figcaption>
             </figure>
 
@@ -541,10 +466,10 @@ export default function ProjectPage() {
               scalable, and highly accurate deep learning system for 3D
               anatomical segmentation. By leveraging architectural and
               algorithmic innovations (dense skip connections, custom loss
-              functions, and augmentation techniques), the model consistently
-              outperformed industry and academic benchmarks. Its adaptability
-              across imaging modalities and organ systems suggests broad utility
-              in clinical diagnostics and surgical planning.
+              functions, and augmentation techniques), the model was comparable
+              to the best entries of the Decathlon. Its adaptability across
+              imaging modalities and organ systems suggests broad utility in
+              clinical diagnostics and surgical planning.
             </p>
             <p className="text-body leading-relaxed text-justify">
               Future work could include real-time inference capabilities,

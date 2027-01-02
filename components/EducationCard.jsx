@@ -15,6 +15,7 @@ import {
   BulletPoint,
   CardToggles,
   BulletList,
+  LinksList,
 } from "@/components/ExperienceCard";
 
 const EducationCard = ({ education }) => {
@@ -66,18 +67,28 @@ const EducationCard = ({ education }) => {
         return <BulletList items={education.coreCourses} />;
       case "thesis":
         return (
-          <div className="flex items-start gap-3">
-            <BulletPoint />
-            <p className="text-sm text-body leading-relaxed text-justify">
-              <span className="font-semibold text-accent">Thesis: </span>
-              {highlightKeywords(education.thesis)}
-            </p>
+          <div className="space-y-3">
+            <div className="flex items-start gap-3">
+              <BulletPoint />
+              <p className="text-sm text-body leading-relaxed text-justify">
+                <span className="font-semibold text-accent">Thesis: </span>
+                {highlightKeywords(education.thesis)}
+              </p>
+            </div>
+            {education.thesisLinks && (
+              <LinksList links={education.thesisLinks} />
+            )}
           </div>
         );
       default:
         return null;
     }
-  }, [activeTab, education.coreCourses, education.thesis]);
+  }, [
+    activeTab,
+    education.coreCourses,
+    education.thesis,
+    education.thesisLinks,
+  ]);
 
   return (
     <article

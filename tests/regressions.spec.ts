@@ -1167,7 +1167,7 @@ test.describe("Last small tap targets at 360px", () => {
     [
       "resource buttons",
       "/portfolio/deep-anatomy/",
-      "main a:has-text('PhD Thesis'), main a:has-text('PhD Abstract')",
+      "main a:has-text('PhD Thesis'), main a:has-text('PhD Summary')",
     ],
     ["certificate titles", "/education/", "article a.group\\/title"],
   ];
@@ -1313,19 +1313,19 @@ test.describe("Page weight", () => {
   });
 
   for (const project of ["deep-anatomy", "sonoguide"]) {
-    test(`${project} shows the feature transfer figure as a video`, async ({
+    test(`${project} shows the data flow figure as a video`, async ({
       page,
       request,
     }) => {
       await page.goto(`/portfolio/${project}/`);
 
       const video = page.locator(
-        `video[controls] source[src="/portfolio/${project}/v-net-feature-transfer.mp4"]`,
+        `video[controls] source[src="/portfolio/${project}/dense-v-net-flow.mp4"]`,
       );
       await expect(video).toHaveCount(1);
 
       const response = await request.get(
-        `/portfolio/${project}/v-net-feature-transfer.mp4`,
+        `/portfolio/${project}/dense-v-net-flow.mp4`,
       );
       expect(response.status()).toBe(200);
       expect(response.headers()["content-type"]).toContain("video/mp4");
