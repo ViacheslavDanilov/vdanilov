@@ -110,11 +110,11 @@ const TEAM_MEMBERS = [
 const RESOURCES = [
   {
     label: "PhD Thesis",
-    url: "https://earchive.tpu.ru/handle/11683/61940?locale=en",
+    url: "/phd/phd-thesis.pdf",
   },
   {
-    label: "PhD Abstract",
-    url: "https://portal.tpu.ru/council/ad-new?dst_id=1142",
+    label: "PhD Summary",
+    url: "/phd/phd-summary.pdf",
   },
 ];
 

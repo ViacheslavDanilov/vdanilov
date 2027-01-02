@@ -32,6 +32,10 @@ const CORE_EDUCATION_DATA = [
     ],
     thesis:
       "Methods and algorithms for medical image segmentation based on machine learning",
+    thesisLinks: [
+      { type: "PDF", title: "Full Thesis", url: "/phd/phd-thesis.pdf" },
+      { type: "PDF", title: "Extended Summary", url: "/phd/phd-summary.pdf" },
+    ],
     logoBrightness: 1.1,
   },
   {

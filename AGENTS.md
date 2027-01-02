@@ -366,6 +366,20 @@ edited from here, and the site cannot read it at build time.
 - The CV selects some of these works by hand in Figma. After a sync that changes a title, a link or
   a total, carry the change into the CV too
 
+## PhD thesis documents
+
+The thesis and its extended summary come from the private repository `phd-thesis`
+(`/Users/viacheslav/projects/personal/phd-thesis`), which is the source of record. The site serves
+the PDFs of its latest release at `public/phd/phd-thesis.pdf` and `public/phd/phd-summary.pdf`.
+People keep these two links, so the paths never change.
+
+To update them after a new release:
+
+- `gh release download -R ViacheslavDanilov/phd-thesis -D <empty folder>` takes the latest release
+- Copy both files over `public/phd/`, and over `phd/` in the Drive folder of the site
+- Check the figures on the SonoGuide and Deep Anatomy pages, and in the SonoGuide line on
+  `/experience`, against the new text
+
 ## Portfolio project pages
 
 Project pages live in `app/portfolio/<project-name>/page.jsx`. Each page keeps its own data

@@ -1167,7 +1167,7 @@ test.describe("Last small tap targets at 360px", () => {
     [
       "resource buttons",
       "/portfolio/deep-anatomy/",
-      "main a:has-text('PhD Thesis'), main a:has-text('PhD Abstract')",
+      "main a:has-text('PhD Thesis'), main a:has-text('PhD Summary')",
     ],
     ["certificate titles", "/education/", "article a.group\\/title"],
   ];
