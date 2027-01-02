@@ -384,7 +384,7 @@ To update them after a new release:
   the others 2400 px). Each has a white margin of 3% of that width inside it, because the thesis
   files have none. Their copies on Drive carry the site's names
 - Check against the new text: the figures and charts on the SonoGuide and Deep Anatomy pages, the
-  SonoGuide description in `lib/projects.js`, and its duty line on `/experience`
+  descriptions of both in `lib/projects.js`, and the SonoGuide duty line on `/experience`
 
 ## Portfolio project pages
 
