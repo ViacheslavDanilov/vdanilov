@@ -315,7 +315,7 @@ export default function ProjectPage() {
               , which animates the network from the input volume to the mask.
             </p>
 
-            {/* Figure 2: Feature Transfer Animation */}
+            {/* Figure 2: Data Flow Animation */}
             <figure id="figure-2" className="mb-6 scroll-mt-24">
               <div className="mx-auto w-full max-w-2xl rounded-xl overflow-hidden border border-line">
                 <AutoplayVideo

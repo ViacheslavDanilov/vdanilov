@@ -1313,7 +1313,7 @@ test.describe("Page weight", () => {
   });
 
   for (const project of ["deep-anatomy", "sonoguide"]) {
-    test(`${project} shows the feature transfer figure as a video`, async ({
+    test(`${project} shows the data flow figure as a video`, async ({
       page,
       request,
     }) => {

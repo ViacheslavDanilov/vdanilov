@@ -316,7 +316,7 @@ export default function ProjectPage() {
               </figcaption>
             </figure>
 
-            {/* Figure 4: Feature Transfer */}
+            {/* Figure 4: Data Flow Animation */}
             <figure id="figure-4" className="scroll-mt-24">
               <div className="mx-auto w-full max-w-2xl rounded-xl overflow-hidden border border-line">
                 <AutoplayVideo
