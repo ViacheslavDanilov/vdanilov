@@ -376,9 +376,10 @@ People keep these two links, so the paths never change.
 To update them after a new release:
 
 - `gh release download -R ViacheslavDanilov/phd-thesis -D <empty folder>` takes the latest release
-- Copy both files over `public/phd/`, and over `phd/` in the Drive folder of the site
-- Check the figures on the SonoGuide and Deep Anatomy pages, and in the SonoGuide line on
-  `/experience`, against the new text
+- Copy both files over `public/phd/`, and over `phd/` in the Drive folder of the site. Overwriting
+  these two with `cp` is the one exception to the additive rule for Drive
+- Check against the new text: the figures and charts on the SonoGuide and Deep Anatomy pages, the
+  SonoGuide description in `lib/projects.js`, and its duty line on `/experience`
 
 ## Portfolio project pages
 
