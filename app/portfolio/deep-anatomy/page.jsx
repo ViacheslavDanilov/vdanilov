@@ -43,7 +43,7 @@ const HIGHLIGHTS_ITEMS = [
   {
     icon: faChartLine,
     label: "Result",
-    text: "Achieved state-of-the-art Dice scores (up to 0.96), outperforming 11 benchmark models in 3 out of 5 tasks, and enabling precise, automated anatomical analysis to support surgical decision-making.",
+    text: "Achieved Dice scores up to 0.96, comparable to the best entries of the Medical Segmentation Decathlon and above all 11 compared entries on 3 of 5 organs, enabling precise, automated anatomical analysis to support surgical decision-making.",
   },
 ];
 
