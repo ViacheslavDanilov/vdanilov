@@ -293,7 +293,7 @@ export default function ProjectPage() {
                 src="/portfolio/deep-anatomy/dense-v-net.webp"
                 alt="Dense V-Net architecture"
                 width={2400}
-                height={2139}
+                height={2154}
                 maxWidth="2xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
@@ -442,7 +442,7 @@ export default function ProjectPage() {
                 src="/portfolio/deep-anatomy/organ-segmentation-samples.webp"
                 alt="Segmentation of the left atrium, pancreas, spleen, hippocampus, and liver"
                 width={2400}
-                height={1960}
+                height={1986}
                 maxWidth="3xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">

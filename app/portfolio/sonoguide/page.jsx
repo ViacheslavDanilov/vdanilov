@@ -305,7 +305,7 @@ export default function ProjectPage() {
                 src="/portfolio/sonoguide/dense-v-net.webp"
                 alt="Dense V-Net architecture"
                 width={2400}
-                height={2139}
+                height={2154}
                 maxWidth="2xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
@@ -389,7 +389,7 @@ export default function ProjectPage() {
                 src="/portfolio/sonoguide/catheter-segmentation-samples.webp"
                 alt="Catheter segmentation on two real and two synthetic volumes"
                 width={2400}
-                height={1787}
+                height={1824}
                 maxWidth="3xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
@@ -405,7 +405,7 @@ export default function ProjectPage() {
                 src="/portfolio/sonoguide/catheter-network-comparison.webp"
                 alt="Test Dice of seven networks and the gain from TTA"
                 width={3400}
-                height={1483}
+                height={1598}
                 maxWidth="2xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">

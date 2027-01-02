@@ -381,7 +381,8 @@ To update them after a new release:
 - The pictures on the two project pages come from `figures/out/` of that repository: `dense-v-net`,
   `catheter-masks` (`catheter-segmentation-samples` here), `organ-masks`
   (`organ-segmentation-samples`) and `instrument-dice` (`catheter-network-comparison`, 3400 px wide,
-  the others 2400 px). Their copies on Drive carry the site's names
+  the others 2400 px). Each has a white margin of 3% of that width inside it, because the thesis
+  files have none. Their copies on Drive carry the site's names
 - Check against the new text: the figures and charts on the SonoGuide and Deep Anatomy pages, the
   SonoGuide description in `lib/projects.js`, and its duty line on `/experience`
 
