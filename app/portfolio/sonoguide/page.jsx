@@ -422,15 +422,15 @@ export default function ProjectPage() {
             <figure id="figure-7" className="mb-8 scroll-mt-24">
               <ImageLightbox
                 src="/portfolio/sonoguide/comparison-with-other-networks.webp"
-                alt="Comparison with Other Networks"
+                alt="Test Dice of seven networks and the gain from TTA"
                 width={3400}
-                height={1500}
+                height={1483}
                 maxWidth="2xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 7.</span> Performance
-                comparison of V-net against FCN, SegNet, Deep Medic, and U-net
-                variants.
+                <span className="text-body">Figure 7.</span> Dice on the test
+                set for V-net (Dense V-Net in the chart) against FCN, SegNet,
+                DeepMedic, and U-net variants, and the gain from TTA.
               </figcaption>
             </figure>
 
