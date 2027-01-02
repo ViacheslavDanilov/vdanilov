@@ -356,7 +356,7 @@ export default function ProjectPage() {
               </li>
               <li>
                 <strong className="text-strong">Standard U-net:</strong> 80.2 ±
-                6.2% DSC
+                5.4% DSC
               </li>
               <li>
                 <strong className="text-strong">SegNet / FCN:</strong> &lt;25%
