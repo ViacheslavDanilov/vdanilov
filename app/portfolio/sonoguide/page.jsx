@@ -16,7 +16,7 @@ import NextProject from "@/components/project/NextProject";
 export const metadata = pageMetadata({
   title: "SonoGuide",
   description:
-    "Deep learning solution for surgical tool segmentation in 3D ultrasound, achieving 93.2% Dice score for real-time catheter localization.",
+    "Deep learning solution for surgical tool segmentation in 3D ultrasound, achieving 93.2% Dice score for catheter localization.",
   path: "/portfolio/sonoguide/",
   image: {
     url: "/portfolio/previews/sonoguide.jpg",
@@ -33,7 +33,7 @@ const HIGHLIGHTS_ITEMS = [
   {
     icon: faBullseye,
     label: "Task",
-    text: "Develop a deep learning solution (V-net) to segment surgical tools in noisy ultrasound volumes for real-time surgical navigation.",
+    text: "Develop a deep learning solution (V-net) to segment surgical tools in noisy ultrasound volumes for surgical navigation.",
   },
   {
     icon: faCogs,
@@ -471,7 +471,7 @@ export default function ProjectPage() {
             </p>
             <p className="text-body leading-relaxed text-justify">
               Future work may include adapting the model for other
-              low-resolution modalities, extending real-time capabilities, and
+              low-resolution modalities, adding real-time inference, and
               integrating AR-based visualization during surgery. The methods are
               also applicable to oncology, neurosurgery, and vascular
               interventions.
