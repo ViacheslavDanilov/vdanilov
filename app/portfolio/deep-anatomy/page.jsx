@@ -170,18 +170,18 @@ export default function ProjectPage() {
                 >
                   Medical Segmentation Decathlon
                 </a>
-                . Its Dice was higher than every one of them on three organs and
-                close to the best on the other two. These results underline the
-                model&apos;s robustness, generalization power, and real-world
-                clinical applicability.
+                . On three organs, its Dice was higher than that of every entry,
+                and on the other two it was within 4 points of the best. These
+                results underline the model&apos;s robustness, generalization
+                power, and real-world clinical applicability.
               </p>
             </div>
           </Section>
 
           <Section title="Data">
             <p className="text-body leading-relaxed mb-4 text-justify">
-              The training data consisted of de-identified, reformatted 3D
-              medical imaging five datasets:
+              The data consisted of five de-identified, reformatted datasets of
+              labeled 3D medical images:
             </p>
             <ul className="space-y-2 text-body mb-6 text-justify">
               <li className="flex items-start gap-2">
@@ -297,9 +297,10 @@ export default function ProjectPage() {
                 maxWidth="2xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 1.</span> Dense V-Net: five
-                encoder blocks, a bottleneck, and five decoder blocks, joined by
-                dense connections. The example input is a catheter volume.
+                <span className="text-body">Figure 1.</span> V-net architecture
+                (Dense V-Net in the figures): five encoder blocks, a bottleneck,
+                and five decoder blocks, joined by skip and dense connections.
+                The example input is a catheter volume from SonoGuide.
               </figcaption>
             </figure>
 
@@ -348,9 +349,10 @@ export default function ProjectPage() {
               </li>
               <li>
                 <strong className="text-strong">Hyperparameter Tuning:</strong>{" "}
-                We applied a t-test-based selection method that tried 69
-                configurations, where a grid search would need about 248
-                million.
+                We applied a t-test-based selection method to the catheter data
+                of SonoGuide. It tried 69 configurations, where a grid search
+                would need about 248 million, and the organs use the same
+                settings.
               </li>
               <li>
                 <strong className="text-strong">Test-Time Augmentation:</strong>{" "}
@@ -466,9 +468,9 @@ export default function ProjectPage() {
               anatomical segmentation. By leveraging architectural and
               algorithmic innovations (dense skip connections, custom loss
               functions, and augmentation techniques), the model was comparable
-              to the best published results. Its adaptability across imaging
-              modalities and organ systems suggests broad utility in clinical
-              diagnostics and surgical planning.
+              to the best entries of the Decathlon. Its adaptability across
+              imaging modalities and organ systems suggests broad utility in
+              clinical diagnostics and surgical planning.
             </p>
             <p className="text-body leading-relaxed text-justify">
               Future work could include real-time inference capabilities,

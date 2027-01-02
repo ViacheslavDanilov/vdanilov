@@ -309,9 +309,10 @@ export default function ProjectPage() {
                 maxWidth="2xl"
               />
               <figcaption className="text-center text-sm text-muted mt-3">
-                <span className="text-body">Figure 3.</span> Dense V-Net: five
-                encoder blocks, a bottleneck, and five decoder blocks, joined by
-                dense connections. The example input is a catheter volume.
+                <span className="text-body">Figure 3.</span> V-net architecture
+                (Dense V-Net in the figures): five encoder blocks, a bottleneck,
+                and five decoder blocks, joined by skip and dense connections.
+                The example input is a catheter volume.
               </figcaption>
             </figure>
 
