@@ -16,7 +16,7 @@ import NextProject from "@/components/project/NextProject";
 export const metadata = pageMetadata({
   title: "SonoGuide",
   description:
-    "Deep learning solution for surgical tool segmentation in 3D ultrasound, achieving 93.6% Dice score for real-time catheter localization.",
+    "Deep learning solution for surgical tool segmentation in 3D ultrasound, achieving 93.2% Dice score for real-time catheter localization.",
   path: "/portfolio/sonoguide/",
   image: {
     url: "/portfolio/previews/sonoguide.jpg",
@@ -43,7 +43,7 @@ const HIGHLIGHTS_ITEMS = [
   {
     icon: faChartLine,
     label: "Result",
-    text: "Achieved 93.6% Dice score, 13 points higher than U-net, and enabled precise, automated catheter detection in clinical ultrasound workflows.",
+    text: "Achieved 93.2% Dice score, 13 points higher than U-net, and enabled precise, automated catheter detection in clinical ultrasound workflows.",
   },
 ];
 
@@ -351,12 +351,12 @@ export default function ProjectPage() {
               <li>
                 <strong className="text-strong">V-net (TTA):</strong>{" "}
                 <span className="font-semibold text-strong">
-                  93.6 ± 2.4% DSC
+                  93.2 ± 2.6% DSC
                 </span>
               </li>
               <li>
-                <strong className="text-strong">Standard U-net:</strong> 80.5 ±
-                5.8% DSC
+                <strong className="text-strong">Standard U-net:</strong> 80.2 ±
+                6.2% DSC
               </li>
               <li>
                 <strong className="text-strong">SegNet / FCN:</strong> &lt;25%
