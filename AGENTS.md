@@ -378,8 +378,10 @@ To update them after a new release:
 - `gh release download -R ViacheslavDanilov/phd-thesis -D <empty folder>` takes the latest release
 - Copy both files over `public/phd/`, and over `phd/` in the Drive folder of the site. Overwriting
   these two with `cp` is the one exception to the additive rule for Drive
-- Figure 7 on SonoGuide is the thesis chart `figures/out/instrument-dice.pdf`, rendered 3400 px wide.
-  Its copies on Drive end in `-thesis-en`; the file there with the site's name is the old chart
+- The pictures on the two project pages come from `figures/out/` of that repository: `dense-v-net`,
+  `catheter-masks` (`catheter-segmentation-samples` here), `organ-masks`
+  (`organ-segmentation-samples`) and `instrument-dice` (`catheter-network-comparison`, 3400 px wide,
+  the others 2400 px). Their copies on Drive carry the site's names
 - Check against the new text: the figures and charts on the SonoGuide and Deep Anatomy pages, the
   SonoGuide description in `lib/projects.js`, and its duty line on `/experience`
 
